@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+
+# Local editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local runtime/cache output
+.cache/
+.tmp/
+tmp/
