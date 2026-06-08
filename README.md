@@ -18,19 +18,19 @@
 全局安装到指定 agent：
 
 ```bash
-npx skills add <owner>/<repo> --skill write-like-human-zh --agent <agent> --global --yes
+npx skills add Nicander93/write-like-human --skill write-like-human-zh --agent <agent> --global --yes
 ```
 
 安装到当前项目的指定 agent skills 目录：
 
 ```bash
-npx skills add <owner>/<repo> --skill write-like-human-zh --agent <agent> --yes
+npx skills add Nicander93/write-like-human --skill write-like-human-zh --agent <agent> --yes
 ```
 
 也可以直接指定仓库里的 skill 路径：
 
 ```bash
-npx skills add https://github.com/<owner>/<repo> --agent <agent> --global --yes
+npx skills add https://github.com/Nicander93/write-like-human --agent <agent> --global --yes
 ```
 
 安装后重启对应 agent。
@@ -41,15 +41,15 @@ npx skills add https://github.com/<owner>/<repo> --agent <agent> --global --yes
 也可以直接把仓库目录复制到目标 agent 的 skills 目录：
 
 ```bash
-git clone https://github.com/<owner>/<repo>.git
-cp -a <repo> <skills-dir>/write-like-human-zh
+git clone https://github.com/Nicander93/write-like-human.git
+cp -a write-like-human <skills-dir>/write-like-human-zh
 ```
 
 Codex 示例：
 
 ```bash
-git clone https://github.com/<owner>/<repo>.git
-cp -a <repo> ~/.codex/skills/write-like-human-zh
+git clone https://github.com/Nicander93/write-like-human.git
+cp -a write-like-human ~/.codex/skills/write-like-human-zh
 ```
 
 安装后重启对应 agent。
