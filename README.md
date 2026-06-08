@@ -11,6 +11,30 @@
 
 ## 安装
 
+### 用 npx skills 安装
+
+推荐用 `skills` CLI 安装。它会从 GitHub 仓库中发现 `SKILL.md`，并安装到目标 agent 的 skills 目录。
+
+全局安装到 Codex：
+
+```bash
+npx skills add <owner>/<repo> --skill write-like-human-zh --agent codex --global --yes
+```
+
+安装到当前项目的 Codex skills 目录：
+
+```bash
+npx skills add <owner>/<repo> --skill write-like-human-zh --agent codex --yes
+```
+
+也可以直接指定仓库里的 skill 路径：
+
+```bash
+npx skills add https://github.com/<owner>/<repo>/tree/main/write-like-human-zh --agent codex --global --yes
+```
+
+安装后重启 Codex。
+
 ### 用 Codex skill installer 安装
 
 如果你的 Codex 环境支持从 GitHub 安装 skill，可以使用仓库路径安装：
