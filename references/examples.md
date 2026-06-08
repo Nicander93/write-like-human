@@ -2,10 +2,34 @@
 
 ## 代码注释
 
+### 公开 API 注释
+
 Before:
 
 ```ts
-// 该函数用于处理用户登录逻辑，通过校验 token 来保障系统安全性。
+/**
+ * 该函数用于根据用户 ID 获取用户资料，提供灵活高效的数据访问能力。
+ */
+function getUserProfile(userId: string): Promise<UserProfile> {}
+```
+
+After:
+
+```ts
+/**
+ * 获取用户资料。
+ *
+ * 用户不存在时返回 null；不会返回已注销账号。
+ */
+function getUserProfile(userId: string): Promise<UserProfile | null> {}
+```
+
+### 实现内部注释
+
+Before:
+
+```ts
+// 如果 token 过期，则返回 401，从而有效保障系统安全性。
 function requireSession(token: string) {}
 ```
 
