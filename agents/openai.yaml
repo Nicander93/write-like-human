@@ -1,0 +1,13 @@
+interface:
+  display_name: 平实中文表达
+  short_description: 用于中文交流与改写，减少刻意口语、含糊表达和金句感，并依据实际反馈持续修订
+  default_prompt: 请用 $write-like-human-zh 改写这段中文，保留原意，写得平实、准确、连贯。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
