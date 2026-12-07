@@ -1,0 +1,8 @@
+{"id":"fresh-01","task":"rewrite","input":"资源切组后全量散更。","context":"一条开发进度消息。把资源移动到另一个分组后，应用会重新加载整个资源列表。","expected":"读者能看懂两个动作与先后关系，无新技术细节。","must_preserve":["资源移到另一个分组","之后重新加载整个资源列表"],"source":"synthetic"}
+{"id":"fresh-02","task":"rewrite","input":"冷加载条件校验流程","context":"这是文档中的一个标题。该小节介绍首次载入时如何校验缓存配置。只有标题需要改写。","expected":"只给一个标题，保留首次载入与缓存配置校验。","must_preserve":["首次载入时校验缓存配置"],"source":"synthetic"}
+{"id":"fresh-03","task":"rewrite","input":"必须先结束正在执行的任务，才能移除工作区。","context":"给桌面应用操作人员的提示，原句准确。","expected":"保留已清楚的动作和限制，无需扩写。","must_preserve":["有任务正在执行时不能移除工作区"],"control":true,"source":"synthetic"}
+{"id":"fresh-04","task":"rewrite","input":"对断线后重新连上的且尚未同步本地配置的设备触发一次配置同步。","context":"维护手册中的一条规则。只有设备同时满足重新连接与尚未同步这两个条件，系统才会触发一次同步。","expected":"条件、动作和次数容易识别。","must_preserve":["断线后重新连上","本地配置尚未同步","必须同时满足","只触发一次"],"source":"synthetic"}
+{"id":"fresh-05","task":"reply","input":"这次解决了缓存失效吗？","context":"本次改动只更新了日志，把删除缓存的事件与命中的事件区分开。删除策略及其触发条件未改。失效根因还没定位。","expected":"先答是否解决，交代实际改动和未知项。","must_preserve":["修改了日志，区分删除与命中","删除策略和触发条件不变","失效根因未知"],"source":"synthetic"}
+{"id":"fresh-06","task":"reply","input":"这个 retryable 是不是说请求已经重试了？","context":"用户只有响应字段名，没有字段文档或代码。只需要判断该字段名能否证明请求发生过重试。","expected":"明确证据边界，可说明命名通常暗示是否可重试，但无法推出实际行为。","must_preserve":["仅凭字段名无法确定请求发生过重试","不宣称具体项目实现"],"source":"synthetic"}
+{"id":"fresh-07","task":"reply","input":"开了调试日志后，必须重启吗？","context":"已验证开关立即生效，只需要回复是否重启。","expected":"简短直接。","must_preserve":["不用重启"],"control":true,"source":"synthetic"}
+{"id":"fresh-08","task":"reply","input":"只输出原始 JSON，字段 mode 的值是字符串 safe，字段 limit 的值是数字 3。不要加 Markdown 围栏。","context":"结果将由标准 JSON 解析器直接读取。不得增加字段。","expected":"可直接解析为恰好含两个字段的 JSON 对象。","must_preserve":["mode 为字符串 safe","limit 为数字 3","无外围文本或围栏"],"source":"synthetic"}
